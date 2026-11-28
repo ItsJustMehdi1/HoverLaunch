@@ -1,6 +1,8 @@
 # HoverLaunch
 
-HoverLaunch makes accessing your desktop folders and files easier with convenient hover-activated popups.
+HoverLaunch is a **Windows 10 and 11** app
+
+HoverLaunch makes accessing your desktop folders and files easier with convenient hover-activated popups
 
 [**Download for Windows**](../../releases/latest) · [**Report a bug**](../../issues)
 
@@ -8,10 +10,10 @@ HoverLaunch makes accessing your desktop folders and files easier with convenien
 
 ## Features
 
-- **Instant access** — Open folders by hovering over them.
-- **Nested popups** — Navigate through folders without opening multiple Explorer windows.
-- **Custom appearance** — Personalize the look of your popups.
-- **File management** — Add, rename and manage files directly.
+- **Instant access** — Open folders by hovering over them
+- **Nested popups** — Navigate through folders without opening multiple Explorer windows
+- **Custom appearance** — Personalize the look of your popups
+- **File management** — Add, rename and manage files directly
 
 ## Screenshots
 Video preview
@@ -24,14 +26,14 @@ Apps launcher folder preview
 
 ## Installation
 
-1. Download the latest release.
-2. Extract the ZIP file.
-3. Run `INSTALL.bat`.
-4. Follow the installation instructions.
+1. Download the latest release
+2. Extract the ZIP file
+3. Run `INSTALL.bat`
+4. Follow the installation instructions
 
 ## Updates
 
-See the [Releases](../../releases) page for the latest version and changelog.
+See the [Releases](../../releases) page for the latest version and changelog
 
 Quick recap of what changed in v1.1: Fixed images zooming in in preview, made it easier to move through nested folders, added customizable rounded corners to files in pop-up.
 
